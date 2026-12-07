@@ -15,10 +15,7 @@ While we welcome spectators, please respect our runners and NEVER record, photog
 
 ## Where is it?
 
-This semester, we will **only be doing the John D Rockefeller Library**, and no other locations. 
-
-### Repeat: we will only be doing the John D Rockefeller Library this year!
-
+This semester, we will definitely be doing the **John D Rockefeller Library**. We may or may not do the **Sciences Library mezzanine and basement**. (No promises!)
 
 ## Where isn't it?
 
